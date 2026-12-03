@@ -7,7 +7,7 @@
   "apis": [
     {
       "type": "mcp",
-      "url": "https://4189989-prod844e47e1-stage.adobeio-static.net/api/v1/web/llm-apps/mcp",
+      "url": "https://4189989-dev6d88ee5e-stage.adobeio-static.net/api/v1/web/llm-apps/mcp",
       "description": "Frescopa MCP server"
     }
   ]
